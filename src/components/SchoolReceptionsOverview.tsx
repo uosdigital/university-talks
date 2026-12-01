@@ -2,18 +2,14 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowLeft } from 'lucide-react';
 import PageHeader from './PageHeader';
-import receptions20July2026 from '../data/receptions-20-july-2026.json';
-import receptions21July2026 from '../data/receptions-21-july-2026.json';
-import receptions22July2026 from '../data/receptions-22-july-2026.json';
-import receptions23July2026 from '../data/receptions-23-july-2026.json';
-import receptions24July2026 from '../data/receptions-24-july-2026.json';
+import receptions12January2027 from '../data/receptions-12-january-2027.json';
+import receptions13January2027 from '../data/receptions-13-january-2027.json';
+import receptions14January2027 from '../data/receptions-14-january-2027.json';
 
 const RECEPTION_PAGES = [
-  { date: receptions20July2026.date, path: '/receptions/20-july-2026' },
-  { date: receptions21July2026.date, path: '/receptions/21-july-2026' },
-  { date: receptions22July2026.date, path: '/receptions/22-july-2026' },
-  { date: receptions23July2026.date, path: '/receptions/23-july-2026' },
-  { date: receptions24July2026.date, path: '/receptions/24-july-2026' },
+  { date: receptions12January2027.date, path: '/receptions/12-january-2027' },
+  { date: receptions13January2027.date, path: '/receptions/13-january-2027' },
+  { date: receptions14January2027.date, path: '/receptions/14-january-2027' },
 ];
 
 const SchoolReceptionsOverview: React.FC = () => {

@@ -2,18 +2,14 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowLeft } from 'lucide-react';
 import PageHeader from './PageHeader';
-import ceremonies20July2026 from '../data/ceremonies-20-july-2026.json';
-import ceremonies21July2026 from '../data/ceremonies-21-july-2026.json';
-import ceremonies22July2026 from '../data/ceremonies-22-july-2026.json';
-import ceremonies23July2026 from '../data/ceremonies-23-july-2026.json';
-import ceremonies24July2026 from '../data/ceremonies-24-july-2026.json';
+import ceremonies12January2027 from '../data/ceremonies-12-january-2027.json';
+import ceremonies13January2027 from '../data/ceremonies-13-january-2027.json';
+import ceremonies14January2027 from '../data/ceremonies-14-january-2027.json';
 
 const CEREMONY_PAGES = [
-  { date: ceremonies20July2026.date, path: '/ceremonies/20-july-2026' },
-  { date: ceremonies21July2026.date, path: '/ceremonies/21-july-2026' },
-  { date: ceremonies22July2026.date, path: '/ceremonies/22-july-2026' },
-  { date: ceremonies23July2026.date, path: '/ceremonies/23-july-2026' },
-  { date: ceremonies24July2026.date, path: '/ceremonies/24-july-2026' },
+  { date: ceremonies12January2027.date, path: '/ceremonies/12-january-2027' },
+  { date: ceremonies13January2027.date, path: '/ceremonies/13-january-2027' },
+  { date: ceremonies14January2027.date, path: '/ceremonies/14-january-2027' },
 ];
 
 const GraduationCeremoniesOverview: React.FC = () => {

@@ -1,0 +1,71 @@
+{
+  "date": "Tuesday 12 January 2027",
+  "slots": [
+    {
+      "time": "9.30am",
+      "entries": [
+        {
+          "faculty": "Faculty of Social Sciences",
+          "schools": [
+            {
+              "name": "School of Information, Journalism and Communication",
+              "programmes": ["Whole school"]
+            },
+            {
+              "name": "School of Sociological Studies, Politics and International Relations",
+              "programmes": ["Whole school"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "time": "12 noon",
+      "entries": [
+        {
+          "faculty": "Faculty of Arts and Humanities",
+          "schools": [
+            {
+              "name": "School of English",
+              "programmes": ["Whole school"]
+            },
+            {
+              "name": "School of History, Philosophy and Digital Humanities",
+              "programmes": ["Whole school"]
+            },
+            {
+              "name": "School of Languages, Arts and Societies",
+              "programmes": ["Whole school"]
+            },
+            {
+              "name": "School of Law",
+              "programmes": ["Whole school"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "time": "3.30pm",
+      "entries": [
+        {
+          "faculty": "Faculty of Social Sciences",
+          "schools": [
+            {
+              "name": "School of Architecture and Landscape",
+              "programmes": ["Whole school"]
+            },
+            {
+              "name": "School of Education",
+              "programmes": ["Whole school"]
+            },
+            {
+              "name": "School of Geography and Planning",
+              "programmes": ["Whole school"]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

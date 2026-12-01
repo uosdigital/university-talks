@@ -1,0 +1,75 @@
+{
+  "date": "Thursday 14 January 2027",
+  "receptions": [
+    {
+      "school": "School of Clinical Dentistry",
+      "sessions": [
+        {
+          "time": "10am to 11am",
+          "location": "Seminar rooms 3 & 4, The School of Clinical Dentistry, 19 Claremont Cres, Broomhall, Sheffield S10 2TA",
+          "detail": "Before the 12 noon ceremony"
+        }
+      ]
+    },
+    {
+      "school": "School of Medicine and Population Health",
+      "sessions": [
+        {
+          "time": "10am to 11.30am",
+          "location": "Inox, Level 5, Students' Union Building Durham Road, Sheffield S10 2TG",
+          "detail": "Before the 12 noon ceremony"
+        }
+      ]
+    },
+    {
+      "school": "School of Allied Health Professions, Pharmacy, Nursing and Midwifery",
+      "sessions": [
+        {
+          "time": "10.30am to 12 noon",
+          "location": "Firth Hall, Firth Court, Sheffield, S10 2TN",
+          "detail": "After the 9.30am ceremony"
+        }
+      ]
+    },
+    {
+      "school": "School of Chemical, Materials and Biological Engineering",
+      "sessions": [
+        {
+          "time": "11.30am to 1.30pm",
+          "location": "Workrooms 3 & 4, 38 Mappin Street, Sheffield S1 4DT",
+          "detail": "After the 9.30am ceremony"
+        }
+      ]
+    },
+    {
+      "school": "School of Mathematical and Physical Sciences",
+      "sessions": [
+        {
+          "time": "1pm to 3pm",
+          "location": "Richard Roberts Atrium, 13 Brook Hill, Sheffield S3 7HF",
+          "detail": "Before the 3.30pm ceremony"
+        }
+      ]
+    },
+    {
+      "school": "School of Psychology",
+      "sessions": [
+        {
+          "time": "1pm to 2.45pm",
+          "location": "Inox, Level 5, Students' Union Building Durham Road, Sheffield S10 2TG",
+          "detail": "Before the 3.30pm ceremony"
+        }
+      ]
+    },
+    {
+      "school": "School of Biosciences",
+      "sessions": [
+        {
+          "time": "1.30pm to 3pm",
+          "location": "Firth Hall, Firth Court, Sheffield, S10 2TN",
+          "detail": "Before the 3.30pm ceremony"
+        }
+      ]
+    }
+  ]
+}

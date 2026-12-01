@@ -1,0 +1,60 @@
+{
+  "date": "Wednesday 13 January 2027",
+  "slots": [
+    {
+      "time": "12 noon",
+      "entries": [
+        {
+          "faculty": "Faculty of Social Sciences",
+          "schools": [
+            {
+              "name": "Management School",
+              "programmes": [
+                "MSc Accounting, Governance and Financial Management",
+                "MSc Business and Organisational Psychology",
+                "MSc Creative and Cultural Industries Management",
+                "MSc Finance and Accounting",
+                "MSc HR Management",
+                "MSc HR Management with CIPD Pathway",
+                "MSc International Marketing and Management",
+                "MSc Logistics and Supply Chain Management",
+                "MSc Strategic Marketing and Branding",
+                "MBA Business Administration",
+                "MSc International Management",
+                "MSc Management",
+                "Management and International Business",
+                "MSc Management and Strategic Leadership"
+              ]
+            },
+            {
+              "name": "School of Economics",
+              "programmes": ["Whole school"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "time": "3.30pm",
+      "entries": [
+        {
+          "faculty": "Faculty of Engineering",
+          "schools": [
+            {
+              "name": "School of Computer Science",
+              "programmes": ["Whole school"]
+            },
+            {
+              "name": "School of Electrical and Electronic Engineering",
+              "programmes": ["Whole school"]
+            },
+            {
+              "name": "School of Mechanical, Aerospace and Civil Engineering",
+              "programmes": ["Whole school"]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

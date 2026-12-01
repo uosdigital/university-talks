@@ -1,0 +1,95 @@
+{
+  "date": "Tuesday 12 January 2027",
+  "receptions": [
+    {
+      "school": "School of English",
+      "sessions": [
+        {
+          "time": "9.30am to 11.30am",
+          "location": "Council Room, Firth Court, Sheffield, S10 2TN",
+          "detail": "Before the 12 noon ceremony"
+        }
+      ]
+    },
+    {
+      "school": "School of Languages, Arts and Societies",
+      "sessions": [
+        {
+          "time": "10.00am to 11.30am",
+          "location": "Workrooms 3 & 4, 38 Mappin Street, Sheffield S1 4DT",
+          "detail": "Before the 12 noon ceremony"
+        }
+      ]
+    },
+    {
+      "school": "School of Sociological Studies, Politics and International Relations",
+      "sessions": [
+        {
+          "time": "10.30am to 12 noon",
+          "location": "Inox, Level 5, Students' Union Building Durham Road, Sheffield S10 2TG",
+          "detail": "After the 9.30am ceremony"
+        }
+      ]
+    },
+    {
+      "school": "School of Information, Journalism and Communications",
+      "sessions": [
+        {
+          "time": "10.45am to 12.15pm",
+          "location": "Firth Hall, Firth Court, Sheffield, S10 2TN",
+          "detail": "After the 9.30am ceremony"
+        }
+      ]
+    },
+    {
+      "school": "School of Geography and Planning",
+      "sessions": [
+        {
+          "time": "1pm to 3pm",
+          "location": "Firth Hall, Firth Court, Sheffield, S10 2TN",
+          "detail": "Before the 3.30pm ceremony"
+        }
+      ]
+    },
+    {
+      "school": "School of History, Philosophy & Digital Humanities",
+      "sessions": [
+        {
+          "time": "1pm to 3pm",
+          "location": "Workrooms 3 & 4, 38 Mappin Street, Sheffield S1 4DT",
+          "detail": "After the 12 noon ceremony"
+        }
+      ]
+    },
+    {
+      "school": "School of Architecture and Landscape",
+      "sessions": [
+        {
+          "time": "1.30pm to 2.30pm",
+          "location": "Floor 16, Arts Tower, Western Bank, Sheffield S10 2TN",
+          "detail": "Before the 3.30pm ceremony"
+        }
+      ]
+    },
+    {
+      "school": "School of Law",
+      "sessions": [
+        {
+          "time": "1.30pm to 3pm",
+          "location": "Inox, Level 5, Students' Union Building Durham Road, Sheffield S10 2TG",
+          "detail": "After the 12 noon ceremony"
+        }
+      ]
+    },
+    {
+      "school": "School of Education",
+      "sessions": [
+        {
+          "time": "4.30pm to 6pm",
+          "location": "Inox, Level 5, Students' Union Building Durham Road, Sheffield S10 2TG",
+          "detail": "After the 3.30pm ceremony"
+        }
+      ]
+    }
+  ]
+}

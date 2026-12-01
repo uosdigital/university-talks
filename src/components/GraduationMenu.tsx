@@ -47,7 +47,7 @@ const GraduationMenu: React.FC = () => {
 
         <div className="flex min-h-0 w-full flex-1 flex-col items-center justify-center text-center">
           <h1 className="mb-6 max-w-full break-words text-[6.25rem] font-source-serif-pro font-bold leading-tight">
-            Congratulations to the Class of 2026!
+            Congratulations to the Class of 2027!
           </h1>
           <p className="max-w-full break-words text-[3rem] font-source-sans-pro font-normal leading-snug">
             You're joining a community of over 300,000 Sheffield alumni across the globe.

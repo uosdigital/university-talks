@@ -1,0 +1,68 @@
+{
+  "date": "Thursday 14 January 2027",
+  "slots": [
+    {
+      "time": "9.30am",
+      "entries": [
+        {
+          "faculty": "Faculty of Health",
+          "schools": [
+            {
+              "name": "School of Allied Health Professions, Nursing and Midwifery",
+              "programmes": ["Whole school"]
+            }
+          ]
+        },
+        {
+          "faculty": "Faculty of Engineering",
+          "schools": [
+            {
+              "name": "School of Chemical, Materials and Biological Engineering",
+              "programmes": ["Whole school"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "time": "12 noon",
+      "entries": [
+        {
+          "faculty": "Faculty of Health",
+          "schools": [
+            {
+              "name": "School of Medicine and Population Health",
+              "programmes": ["Whole school"]
+            },
+            {
+              "name": "School of Clinical Dentistry",
+              "programmes": ["Whole school"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "time": "3.30pm",
+      "entries": [
+        {
+          "faculty": "Faculty of Science",
+          "schools": [
+            {
+              "name": "School of Biosciences",
+              "programmes": ["Whole school"]
+            },
+            {
+              "name": "School of Mathematical and Physical Sciences",
+              "programmes": ["Whole school"]
+            },
+            {
+              "name": "School of Psychology",
+              "programmes": ["Whole school"]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

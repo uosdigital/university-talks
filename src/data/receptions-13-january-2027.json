@@ -1,0 +1,55 @@
+{
+  "date": "Wednesday 13 January 2027",
+  "receptions": [
+    {
+      "school": "School of Computer Science",
+      "sessions": [
+        {
+          "time": "1pm to 2.45pm",
+          "location": "Firth Hall, Firth Court, Sheffield, S10 2TN",
+          "detail": "Before the 3.30pm ceremony"
+        }
+      ]
+    },
+    {
+      "school": "School of Economics",
+      "sessions": [
+        {
+          "time": "1pm to 3pm",
+          "location": "Council Room, Firth Court, Sheffield, S10 2TN",
+          "detail": "After the 12 noon ceremony"
+        }
+      ]
+    },
+    {
+      "school": "School of Mechanical, Aerospace and Civil Engineering",
+      "sessions": [
+        {
+          "time": "1pm to 3pm",
+          "location": "Mappin Hall, Mappin Building, Mappin Street, Sheffield S1 4DT",
+          "detail": "Before the 3.30pm ceremony"
+        }
+      ]
+    },
+    {
+      "school": "School of Electrical and Electronic Engineering",
+      "sessions": [
+        {
+          "time": "1.30pm to 3pm",
+          "location": "Workroom 2, 38 Mappin Street, Sheffield S1 4DT",
+          "detail": "Before the 3.30pm ceremony"
+        }
+      ]
+    },
+    {
+      "school": "Management School",
+      "sessions": [
+        {
+          "time": "3.30pm to 5.30pm",
+          "location": "Firth Hall, Firth Court, Sheffield, S10 2TN",
+          "detail": "After the 12 noon ceremony"
+        }
+      ]
+    }
+  ]
+}
