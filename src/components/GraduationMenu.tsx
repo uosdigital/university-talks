@@ -4,6 +4,7 @@ import { Link } from 'react-router-dom';
 const MENU_ITEMS = [
   { label: 'Graduation ceremonies', path: '/ceremonies' },
   { label: 'School receptions', path: '/receptions' },
+  { label: 'Plan your day', path: '/plan-your-day' },
   { label: 'Further information', path: '/further-information' },
 ];
 

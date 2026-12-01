@@ -6,6 +6,7 @@ import GraduationSchedule from './components/GraduationSchedule';
 import SchoolReceptions from './components/SchoolReceptions';
 import SchoolReceptionsOverview from './components/SchoolReceptionsOverview';
 import GraduationFurtherInfo from './components/GraduationFurtherInfo';
+import GraduationPlanYourDay from './components/GraduationPlanYourDay';
 import ceremonies12January2027 from './data/ceremonies-12-january-2027.json';
 import ceremonies13January2027 from './data/ceremonies-13-january-2027.json';
 import ceremonies14January2027 from './data/ceremonies-14-january-2027.json';
@@ -27,6 +28,7 @@ export default function App() {
         <Route path="/receptions/12-january-2027" element={<SchoolReceptions day={receptions12January2027} />} />
         <Route path="/receptions/13-january-2027" element={<SchoolReceptions day={receptions13January2027} />} />
         <Route path="/receptions/14-january-2027" element={<SchoolReceptions day={receptions14January2027} />} />
+        <Route path="/plan-your-day" element={<GraduationPlanYourDay />} />
         <Route path="/further-information" element={<GraduationFurtherInfo />} />
       </Routes>
     </BrowserRouter>
